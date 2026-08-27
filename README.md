@@ -9,7 +9,7 @@ My GitHub is a collection of implementations, experiments, and projects built wh
 ---
 
 ## Areas of Work
-
+- NLP
 - Machine Learning
 - Deep Learning
 - Neural Networks
